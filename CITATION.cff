@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data, credit OpenStreetMap contributors and cite the study."
+title: "The local digital gap: websites, phone numbers and opening hours of local businesses on OpenStreetMap"
+type: dataset
+authors:
+  - name: "Get a List Of"
+    website: "https://getalistof.com"
+url: "https://getalistof.com/local-digital-gap/"
+repository-code: "https://github.com/bolvein-firex/local-digital-gap"
+license: ODbL-1.0
+date-released: "2026-11-11"
+keywords: [openstreetmap, local businesses, open data, websites, digital divide]
